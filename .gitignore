@@ -1,0 +1,6 @@
+build/
+*.apk
+*.idsig
+# 署名鍵は公開しない
+*.keystore
+*.jks
